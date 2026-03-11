@@ -1,0 +1,7 @@
+# Bookmark Triage Tool
+# No external dependencies — uses Python standard library only.
+# Python 3.10+ required (for type hints like str | None).
+#
+# You DO need Ollama running locally for the classify step.
+# Install Ollama from: https://ollama.com
+# Then pull a model:  ollama pull llama3.2

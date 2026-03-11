@@ -1,0 +1,4 @@
+data/bookmarks.db
+data/exports/*.csv
+__pycache__/
+*.pyc
